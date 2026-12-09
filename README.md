@@ -1,6 +1,6 @@
 # Autonomous Vehicle – Road Perception Prototype
 
-Final-year Computer Science Engineering project at Siddaganga Institute of Technology. This repository documents the available Python perception modules for an autonomous vehicle prototype, combining classical computer vision and YOLOv5-based object detection.
+ This repository documents the available Python perception modules for an autonomous vehicle prototype, combining classical computer vision and YOLOv5-based object detection.
 
 **Status:** Archived engineering project / educational prototype. The uploaded modules are not a complete self-driving system. End-to-end execution and model accuracy have not been verified in this archive.
 
