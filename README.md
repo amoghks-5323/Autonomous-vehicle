@@ -102,6 +102,16 @@ No hardware control, fully autonomous navigation or measured accuracy is claimed
 
 ## Credits and publication
 
-Engineering project associated with Amogh Venkatesh Prasad K S and the original project team. Individual contributions and other team credits should be confirmed and documented before publication.
+This Autonomous Vehicle project was developed as part of the
+final-year engineering curriculum at Siddaganga Institute of
+Technology, Tumakuru.
+
+- Contributor: Amogh Venkatesh Prasad K S
+- Department: Computer Science and Engineering
+- Project Type: Final-Year Major Project
+- Academic Year: 2024–2025
+
+This repository showcases the technical implementation and
+development of the Autonomous Vehicle project.
 
 This project uses [Ultralytics YOLOv5](https://github.com/ultralytics/yolov5). Original framework notices are retained where present. The supplied training, validation and export scripts identify the upstream AGPL-3.0 license. Before making this repository public, verify the applicable upstream license requirements, include required license and attribution notices, confirm the origin and redistribution rights of all code, model weights and calibration data, and obtain any required project-team or institutional permissions. No new repository-wide license has been assigned in this draft.
